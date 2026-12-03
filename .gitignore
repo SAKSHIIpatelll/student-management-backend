@@ -1,0 +1,22 @@
+@"
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+.env.*
+
+# IDE files
+.vscode/
+.idea/
+"@ | Set-Content .gitignore
